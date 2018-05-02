@@ -1,5 +1,3 @@
-# ESTÁGIO SUPERVISIONADO
-
 **Autor:** Jomar Antônio Cardoso
 
 **Empresa:** CWI Software
