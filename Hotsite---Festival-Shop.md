@@ -13,7 +13,7 @@ Pelo fato das imagens das "prateleiras" de produtos estarem em uma ordem não co
 ![Grid 1](https://github.com/jomarcardoso/estagio-supervisionado/blob/master/tarefas/Festival-Shop/arquivos/grid-paint-1.jpg)
 
 
-![Grid 2](arquivos/grid-paint-2.jpg)
+![Grid 2](https://github.com/jomarcardoso/estagio-supervisionado/blob/master/tarefas/Festival-Shop/arquivos/grid-paint-2.jpg)
 Por precisar dar suporte ao Internet Explorer 11, fiz o mesmo de forma compatível
 
 ```
