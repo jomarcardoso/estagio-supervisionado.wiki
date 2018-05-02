@@ -1,4 +1,4 @@
-[retornar](https://github.com/jomarcardoso/estagio-supervisionado/wiki)
+[retornar](https://github.com/jomarcardoso/estagio-supervisionado/wiki/Hotsites)
 
 A Tarefa aqui constitui-se em melhorar a plataforma para desenvolvimento de dos hotsites.
 
@@ -39,4 +39,4 @@ Incluí na documentação a forma de uso e um exemplo.
 ### Fonts
 Inclui os @font-face de todas as marcas para não precisar procurar a cada vez que for criar um novo hotsite.
 
-[retornar](https://github.com/jomarcardoso/estagio-supervisionado/wiki)
+[retornar](https://github.com/jomarcardoso/estagio-supervisionado/wiki/Hotsites)
