@@ -1,4 +1,4 @@
-[retornar](https://github.com/jomarcardoso/estagio-supervisionado/wiki)
+[retornar](https://github.com/jomarcardoso/estagio-supervisionado/wiki/Hotsites)
 
 Recebido layout do novo Hotsite promocional da marca Schutz.
 Todo Hotsite é feito no ambiente de hotsites criado pela equipe [Hotsite-template](https://github.com/jomarcardoso/estagio-supervisionado/blob/master/extras/hotsites-template.md)
@@ -77,4 +77,4 @@ Adicionado todos os links e ajustado a responsividade para demais
 
 Como a página vai dentro de outra da plataforma Hybris houve conflito de CSS e precisei sobrescrever alguns.
 
-[retornar](https://github.com/jomarcardoso/estagio-supervisionado/wiki)
+[retornar](https://github.com/jomarcardoso/estagio-supervisionado/wiki/Hotsites)
