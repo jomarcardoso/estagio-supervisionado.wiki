@@ -12,6 +12,6 @@ Melhorar habilidades e conhecimeto com hotsites variados.
 
 ### Tarefas que estarei envolvido
 - [Hotsites](https://github.com/jomarcardoso/estagio-supervisionado/wiki/Hotsites)
-- [Front Vendors](tarefas/Front-Vendors/Front-Vendors.md)
+- [Front Vendors](https://github.com/jomarcardoso/estagio-supervisionado/wiki/Front-Vendors)
 - [Organizar](tarefas/Organizar/Organizar.md)
 - [Melhoria de processos de desenvolvimento](https://github.com/jomarcardoso/estagio-supervisionado/wiki/Melhorias-de-Processos-de-Desenvolvimento)
