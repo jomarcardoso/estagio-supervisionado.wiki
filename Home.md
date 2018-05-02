@@ -13,4 +13,4 @@ Melhorar habilidades e conhecimeto com hotsites variados.
 - [Hotsites Template](tarefas/Hotsites-Template/Hotsites-Template.md)
 - [Front Vendors](tarefas/Front-Vendors/Front-Vendors.md)
 - [Organizar](tarefas/Organizar/Organizar.md)
-- [Melhoria de processos de desenvolvimento](https://github.com/jomarcardoso/estagio-supervisionado/wiki/MELHORIAS-DE-PROCESSOS-E-DE-DESENVOLVIMENTO)
+- [Melhoria de processos de desenvolvimento](https://github.com/jomarcardoso/estagio-supervisionado/wiki/Melhorias-de-Processos-de-Desenvolvimento)
