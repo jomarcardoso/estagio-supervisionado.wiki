@@ -51,16 +51,12 @@ Nesta forma de trabalhar cada item diz a sua posição e não o container.
 
 ![Versão 1](https://github.com/jomarcardoso/estagio-supervisionado/blob/master/tarefas/Festival-Shop/arquivos/versao-1.jpg)
 
-**Horas trabalhadas:** 5
 
 ## Versão Desktop
 Continuado o trabalho, inserindo html e CSS.
 Versão Desktop concluída, com alguns ajustes pendentes.
 
-
 ![Versão 1](https://github.com/jomarcardoso/estagio-supervisionado/blob/master/tarefas/Festival-Shop/arquivos/versao-2.jpg)
-
-**Horas trabalhadas:** 18
 
 ## Versão Mobile
 
@@ -69,7 +65,8 @@ Versão Desktop concluída, com alguns ajustes pendentes.
 
 A versão mobile chegou depois da desktop, então eu não sabia como precisava organizar os elementos HTML, mas como optei por usar display: grid, a conversão foi mais simples.
 
-Fiz novamente o grid no Paint:
+**Fiz novamente o grid no Paint:**
+
 ![Layout Mobile](https://github.com/jomarcardoso/estagio-supervisionado/blob/master/tarefas/Festival-Shop/arquivos/grid-paint-3.jpg)
 
 Não esperava que o botão de compra mudasse de lugar no grid, coloquei ele para baixo com position: absolute.
