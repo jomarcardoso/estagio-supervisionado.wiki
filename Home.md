@@ -1,9 +1,7 @@
 # ESTÁGIO SUPERVISIONADO
 
 **Autor:** Jomar Antônio Cardoso
-
 **Empresa:** CWI Software
-
 **Local:** Ecommerce Arezzo & Co
 
 Realizarei meu estágio como prestador e serviço da CWI para a empresa Arezzo.
