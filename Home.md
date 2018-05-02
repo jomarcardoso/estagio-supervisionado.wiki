@@ -10,7 +10,7 @@ Melhorar habilidades e conhecimeto com hotsites variados.
 
 ### Tarefas que estarei envolvido
 - [Hotsite Festival Shop](tarefas/Festival-Shop/Festival-Shop.md)
-- [Hotsites Template](tarefas/Hotsites-Template/Hotsites-Template.md)
+- [Hotsites Template](https://github.com/jomarcardoso/estagio-supervisionado/wiki/Hotsites-Template)
 - [Front Vendors](tarefas/Front-Vendors/Front-Vendors.md)
 - [Organizar](tarefas/Organizar/Organizar.md)
 - [Melhoria de processos de desenvolvimento](https://github.com/jomarcardoso/estagio-supervisionado/wiki/Melhorias-de-Processos-de-Desenvolvimento)
