@@ -24,11 +24,10 @@ Aqui usamos SASS para compilar o CSS e as vezes por falta de conhecimento ou cos
 As pastas de JS/CSS da lojas não seguem um padrão, alguns códigos estão dentro de "/assets", outros dentro de "/src"
 
 ### Footer Arezzo
-*Relatório de teste de CSS Grid e BEM*
-ontem testei um novo footer para Arezzo usando "display: grid" para não precisar esconder a versão mobile e mostrar a desktop e vice versa...
+Testei um novo footer para Arezzo usando "display: grid" para não precisar esconder a versão mobile e mostrar a desktop e vice versa...
 Também usei BEM para que a sobrescrita de CSS seja muito mais fácil, no caso apenas com "media queries" e modificadores.
-*Conclusões que tive:*
-*Grid* consegue atender ao footer atual de Arezzo, mas dificulta futuras modificações, isso porque ele resolve problemas como organização e ordem de elementos, mas no caso do layout mudar a complexidade aumentaria surgiriam "gambias" como para esconder elementos somente mobile ou somente desktop...
-*BEM* já testei em vários hotsites e brevemente no teste de ontem, considero a melhor forma de organizar o CSS de um componente e facilmente sobrescrever sem apelar para !important https://github.com/ArezzoCo/documentation/wiki/Padrões-de-Projeto#bem. Problema: alguns "helpers" das marcas já possuem um seletor mais forte que um componente escrito em BEM, uma ideia pro futuro seria reescrever esses helpers e combinar com %extend do scss.
+**Conclusões que tive:**
+**Grid** consegue atender ao footer atual de Arezzo, mas dificulta futuras modificações, isso porque ele resolve problemas como organização e ordem de elementos, mas no caso do layout mudar a complexidade aumentaria surgiriam "gambias" como para esconder elementos somente mobile ou somente desktop...
+**BEM** já testei em vários hotsites e brevemente no teste de ontem, considero a melhor forma de organizar o CSS de um componente e [facilmente sobrescrever](https://github.com/jomarcardoso/estagio-supervisionado/wiki/Melhorias-de-Processos-de-Desenvolvimento#bem) sem apelar para !important. Problema: alguns "helpers" das marcas já possuem um seletor mais forte que um componente escrito em BEM, uma ideia pro futuro seria reescrever esses helpers e combinar com %extend do scss.
 
 [retornar](https://github.com/jomarcardoso/estagio-supervisionado/wiki)
