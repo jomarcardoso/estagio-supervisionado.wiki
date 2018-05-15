@@ -70,6 +70,38 @@ Sucesso.
 1. ao invés de ```_imports.scss``` criei uma pasta com utilitários onde contém apenas "mixins", "variables" e outros que não sejam códigos CSS, assim qualquer que precisar importar não repetirá código.
 2. Separei os códigos específicos de cada página e coloquei dentro de uma pasta "pages", assim evita carregar CSS que não será utilizado. Não mais é gerado um pacote com todo o código, há uma verificação no JSP que envia o código comum + o específico da página que está sendo acessada.
 3. A hierarquia de pastas ficou assim:
+```
+scss
+├── main.scss
+├── common
+    └── _media-queries.scss
+    └── _reset.scss
+├── components
+    └── _checkbox.scss
+    └── _collapse.scss
+    └── ...
+├── pages
+    └── account.scss
+    └── account
+        └── account
+            └── _account.scss
+            └── _account-tablet.scss
+            └── _account-desktop.scss
+    └── ...
+├── partials
+    └── footer.scss
+    └── header.scss
+├── plugins
+    └── ...
+├── utils
+    └── _colors.scss
+    └── _fonts.scss
+    └── _utils.scss
+```
 
+Desta nova forma ainda continua com os arquivos extensos que em breve pretendo mexer, porém reduz bastante o carregamento por página.
+```plugins``` são arquivos de terceiros
+```components``` no momentos são importados como "comuns", mas pode ser avaliado melhorias no futuro.
+```main.scss``` nao importa mais os arquivos das páginas
 
 [retornar](https://github.com/jomarcardoso/estagio-supervisionado/wiki)
