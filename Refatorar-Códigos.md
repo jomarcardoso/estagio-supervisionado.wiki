@@ -107,8 +107,8 @@ Desta nova forma ainda continua com os arquivos extensos que em breve pretendo m
 ### Botões invertidos
 Considero pequenas mudanças necessárias para as grandes serem menos complexas e menos suscetíveis a erros.
 As marcas Anacapri e Fiever possuiam seus botões invertidos do padrão de todas as lojas (btn-default e btn-primary). Com a criação do checkout unificado ficou evidente que deveria ser mudado. Algo que foi enrolado por mais de uma ano foi feito com 3 substituições: 
-"btn-default" -> "btn-oi"
-"btn-primary" -> "btn-default"
-"btn-oi" -> "btn-primary"
+- "btn-default" -> "btn-oi"
+- "btn-primary" -> "btn-default"
+- "btn-oi" -> "btn-primary"
 
 [retornar](https://github.com/jomarcardoso/estagio-supervisionado/wiki)
