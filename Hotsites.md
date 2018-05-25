@@ -9,5 +9,6 @@ O prazo de entrega dos hotsites sempre é curto e também pelo pagamento ser pel
 
 ## Trabalhos realizados
 - [Festival Shop](https://github.com/jomarcardoso/estagio-supervisionado/wiki/Hotsite---Festival-Shop)
+- [Amor Descomplicado](https://github.com/jomarcardoso/estagio-supervisionado/wiki/Hotsite---Amor-Descomlicado)
 
 [retornar](https://github.com/jomarcardoso/estagio-supervisionado/wiki)
