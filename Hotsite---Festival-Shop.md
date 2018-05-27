@@ -3,7 +3,7 @@
 Recebido layout do novo Hotsite promocional da marca Schutz.
 Todo Hotsite é feito no ambiente de hotsites criado pela equipe [Hotsite-template](https://github.com/jomarcardoso/estagio-supervisionado/blob/master/extras/hotsites-template.md)
 
-![Layout desktop](https://github.com/jomarcardoso/estagio-supervisionado/wiki/Hotsites-Template)
+![Layout desktop](https://bitbucket.org/jomarcardoso/estagio-supervisionado-feevale/raw/590c80df7c4a82678108d5f99826e3c17161c677/arquivos/festival-shop/hotsite-fs-desktop.jpg)
 ## Estruturando
 
 Pelo fato das imagens das "prateleiras" de produtos estarem em uma ordem não convencional decidi usar grid-layout para organizar.
