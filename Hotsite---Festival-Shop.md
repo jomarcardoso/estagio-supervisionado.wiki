@@ -12,7 +12,7 @@ Pelo fato das imagens das "prateleiras" de produtos estarem em uma ordem não co
 ![Grid 1](https://bitbucket.org/jomarcardoso/estagio-supervisionado-feevale/raw/590c80df7c4a82678108d5f99826e3c17161c677/arquivos/festival-shop/grid-paint-1.jpg)
 
 
-![Grid 2]https://bitbucket.org/jomarcardoso/estagio-supervisionado-feevale/raw/590c80df7c4a82678108d5f99826e3c17161c677/arquivos/festival-shop/grid-paint-2.jpg)
+![Grid 2](https://bitbucket.org/jomarcardoso/estagio-supervisionado-feevale/raw/590c80df7c4a82678108d5f99826e3c17161c677/arquivos/festival-shop/grid-paint-2.jpg)
 Por precisar dar suporte ao Internet Explorer 11, fiz o mesmo de forma compatível
 
 ```
