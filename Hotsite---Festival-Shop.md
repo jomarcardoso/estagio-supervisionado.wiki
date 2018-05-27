@@ -1,19 +1,18 @@
-[retornar](https://github.com/jomarcardoso/estagio-supervisionado/wiki/Hotsites)
+[retornar](https://bitbucket.org/jomarcardoso/estagio-supervisionado-feevale/wiki/Hotsites)
 
 Recebido layout do novo Hotsite promocional da marca Schutz.
 Todo Hotsite é feito no ambiente de hotsites criado pela equipe [Hotsite-template](https://github.com/jomarcardoso/estagio-supervisionado/blob/master/extras/hotsites-template.md)
 
-![Layout desktop](https://github.com/jomarcardoso/estagio-supervisionado/blob/master/tarefas/Festival-Shop/arquivos/hotsite-fs-desktop.jpg)
-
+![Layout desktop](https://github.com/jomarcardoso/estagio-supervisionado/wiki/Hotsites-Template)
 ## Estruturando
 
 Pelo fato das imagens das "prateleiras" de produtos estarem em uma ordem não convencional decidi usar grid-layout para organizar.
 
 **Desenhei o grid no paint:**
-![Grid 1](https://github.com/jomarcardoso/estagio-supervisionado/blob/master/tarefas/Festival-Shop/arquivos/grid-paint-1.jpg)
+![Grid 1](https://bitbucket.org/jomarcardoso/estagio-supervisionado-feevale/raw/590c80df7c4a82678108d5f99826e3c17161c677/arquivos/festival-shop/grid-paint-1.jpg)
 
 
-![Grid 2](https://github.com/jomarcardoso/estagio-supervisionado/blob/master/tarefas/Festival-Shop/arquivos/grid-paint-2.jpg)
+![Grid 2]https://bitbucket.org/jomarcardoso/estagio-supervisionado-feevale/raw/590c80df7c4a82678108d5f99826e3c17161c677/arquivos/festival-shop/grid-paint-2.jpg)
 Por precisar dar suporte ao Internet Explorer 11, fiz o mesmo de forma compatível
 
 ```
@@ -49,25 +48,25 @@ Nesta forma de trabalhar cada item diz a sua posição e não o container.
 
 **Resultado:**
 
-![Versão 1](https://github.com/jomarcardoso/estagio-supervisionado/blob/master/tarefas/Festival-Shop/arquivos/versao-1.jpg)
+![Versão 1](https://bitbucket.org/jomarcardoso/estagio-supervisionado-feevale/raw/590c80df7c4a82678108d5f99826e3c17161c677/arquivos/festival-shop/versao-1.jpg)
 
 
 ## Versão Desktop
 Continuado o trabalho, inserindo html e CSS.
 Versão Desktop concluída, com alguns ajustes pendentes.
 
-![Versão 1](https://github.com/jomarcardoso/estagio-supervisionado/blob/master/tarefas/Festival-Shop/arquivos/versao-2.jpg)
+![Versão 1](https://bitbucket.org/jomarcardoso/estagio-supervisionado-feevale/raw/590c80df7c4a82678108d5f99826e3c17161c677/arquivos/festival-shop/versao-2.jpg)
 
 ## Versão Mobile
 
 
-[Layout Mobile](https://github.com/jomarcardoso/estagio-supervisionado/blob/master/tarefas/Festival-Shop/arquivos/hotsite-fs-mobile.jpg)
+[Layout Mobile](https://bitbucket.org/jomarcardoso/estagio-supervisionado-feevale/raw/590c80df7c4a82678108d5f99826e3c17161c677/arquivos/festival-shop/hotsite-fs-mobile.jpg)
 
 A versão mobile chegou depois da desktop, então eu não sabia como precisava organizar os elementos HTML, mas como optei por usar display: grid, a conversão foi mais simples.
 
 **Fiz novamente o grid no Paint:**
 
-![Layout Mobile](https://github.com/jomarcardoso/estagio-supervisionado/blob/master/tarefas/Festival-Shop/arquivos/grid-paint-3.jpg)
+![Layout Mobile](https://bitbucket.org/jomarcardoso/estagio-supervisionado-feevale/raw/590c80df7c4a82678108d5f99826e3c17161c677/arquivos/festival-shop/grid-paint-3.jpg)
 
 Não esperava que o botão de compra mudasse de lugar no grid, coloquei ele para baixo com position: absolute.
 
@@ -77,4 +76,4 @@ Adicionado todos os links e ajustado a responsividade para demais
 
 Como a página vai dentro de outra da plataforma Hybris houve conflito de CSS e precisei sobrescrever alguns.
 
-[retornar](https://github.com/jomarcardoso/estagio-supervisionado/wiki/Hotsites)
+[retornar](https://bitbucket.org/jomarcardoso/estagio-supervisionado-feevale/wiki/Hotsites)
